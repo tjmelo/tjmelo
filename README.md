@@ -1,84 +1,89 @@
-<img src="./images/tmwd.svg" width="150" align="left"/>
+<div align="center">
 
-### Hi Guys! 🔥
+<img src="./images/logo.svg" width="160" alt="Thiago Melo logo"/>
 
-> My name is **Thiago Melo**. <br />
-> I'm a Web Developer **Front End** and Designer de Interfaces web
+# Hi, I'm Thiago Melo
 
+### Full-Stack Software Engineer · React · Node.js · .NET
 
-<br >
+I build reliable products from the database to the pixel.
 
-_"He who is faithful in little is faithful in much"_
+[![Portfolio](https://img.shields.io/badge/Portfolio-f29f05?style=for-the-badge&logoColor=1f1f1f)](https://github.com/tjmelo/tjmelo)
+[![Resume (EN-US)](https://img.shields.io/badge/Resume%20EN%2DUS-f2e205?style=for-the-badge&logo=readdotcv&logoColor=1f1f1f)](./resumes/Thiago_Melo_Resume_EN.pdf)
+[![Currículo (PT-BR)](https://img.shields.io/badge/Curr%C3%ADculo%20PT%2DBR-f29f05?style=for-the-badge&logo=readdotcv&logoColor=1f1f1f)](./resumes/Thiago_Melo_CV_PT-BR.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f1f1f?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://linkedin.com/in/tmwd)
+[![Email](https://img.shields.io/badge/Email-1f1f1f?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:thiago.tmwd@gmail.com)
 
-**My skills:**
----
+</div>
 
-#### Pillars Front End Coding
+## About me
 
-![HTML](https://img.shields.io/badge/HTML-gray?style=flat&logo=html5)
-![JavaScript](https://img.shields.io/badge/JavaScript-gray?style=flat&logo=javascript)
-![CSS](https://img.shields.io/badge/CSS-gray?style=flat&logo=CSS3)
----
+I'm a full-stack engineer and interface-focused developer based in Brazil, with experience taking products from the first technical decision through design, implementation, deployment, and maintenance.
 
-#### Package Deploy
+I care about both sides of the product: robust APIs and data models on one side, and fast, accessible, thoughtful interfaces on the other. I enjoy simplifying complex problems, collaborating closely with designers and product teams, and shipping useful software with a steady pace.
 
-![Yarn](https://img.shields.io/badge/Yarn-gray?style=flat&logo=Yarn)
-![npm](https://img.shields.io/badge/npm-gray?style=flat&logo=npm)
-![Webpack](https://img.shields.io/badge/Webpack-gray?style=flat&logo=Webpack)
-![Vite](https://img.shields.io/badge/Vite-gray?style=flat&logo=Vite)
-![Node.js](https://img.shields.io/badge/Node.js-gray?style=flat&logo=Node.js)
-![Docker](https://img.shields.io/badge/Docker-gray?style=flat&logo=Docker)
-![Netlify](https://img.shields.io/badge/Netlify-gray?style=flat&logo=Netlify)
----
+- Building end-to-end web products
+- Designing clean APIs and application architecture
+- Creating responsive and accessible React interfaces
+- Working across frontend, backend, databases, and cloud
+- Turning early-stage ideas into reliable software
 
-#### Frameworks
+## What I build
 
-![Boostrap](https://img.shields.io/badge/Bootstrap-gray?style=flat&logo=Bootstrap)
-![MUI](https://img.shields.io/badge/MaterialUI-gray?style=flat&logo=MUI)
-![Angular](https://img.shields.io/badge/Angular-gray?style=flat&logo=Angular)
----
+I use modern web technologies to deliver complete solutions:
 
-#### Libs
+| Frontend | Backend | Data & Cloud |
+| --- | --- | --- |
+| React | Node.js | MySQL |
+| TypeScript | .NET | SQL Server |
+| Next.js | REST APIs | Azure |
+| JavaScript | ASP.NET | Docker |
+| CSS | API design | CI/CD |
 
-![React](https://img.shields.io/badge/React-gray?style=flat&logo=React)
-![React Router](https://img.shields.io/badge/ReactRouter-gray?style=flat&logo=React-Router)
-![React Redux](https://img.shields.io/badge/Redux-gray?style=flat&logo=Redux)
-![React Redux Saga](https://img.shields.io/badge/ReduxSaga-gray?style=flat&logo=Redux-Saga)
-![Next.js](https://img.shields.io/badge/Next.js-gray?style=flat&logo=Next.js)
-![React Query](https://img.shields.io/badge/ReactQuery-gray?style=flat&logo=ReactQuery)
-![React Hook Form](https://img.shields.io/badge/ReactHookForm-gray?style=flat&logo=ReactHookForm)
-![Module Federation](https://img.shields.io/badge/ModuleFederation-gray?style=flat&logo=Webpack)
----
+## Core expertise
 
-#### Tests
+```text
+React and TypeScript  ████████████████████  Frontend
+Node.js and REST APIs ███████████████████░ Backend
+.NET and SQL          ██████████████████░░  Backend & data
+Cloud and DevOps      ████████████████░░░░  Azure · Docker · CI/CD
+Product delivery      ████████████████████  Architecture to interface
+```
 
-![Jest](https://img.shields.io/badge/Jest-gray?style=flat&logo=Jest)
-![Testing Library](https://img.shields.io/badge/TestingLibrary-gray?style=flat&logo=TestingLibrary)
-![Cypress](https://img.shields.io/badge/Cypress-gray?style=flat&logo=Cypress)
----
+## Experience
 
-#### Quality
+**Senior Full-Stack Engineer**
+Leading end-to-end delivery for early-stage products, including architecture, API design, React interfaces, and CI/CD.
 
-![CI/CD](https://img.shields.io/badge/CircleCI-gray?style=flat&logo=CircleCI)
-![esLint](https://img.shields.io/badge/ESLint-gray?style=flat&logo=ESLint)
-![SytleLint](https://img.shields.io/badge/stylelint-gray?style=flat&logo=stylelint)
-![Github](https://img.shields.io/badge/GitHub-gray?style=flat&logo=GitHub)
-![GitLab](https://img.shields.io/badge/GitLab-gray?style=flat&logo=GitLab)
----
+**Full-Stack Engineer** 
+Owned a .NET and React platform serving monthly users, improved page performance, and rebuilt the reporting pipeline.
 
-#### Powerfull
+**Software Engineer** 
+Shipped client web applications with Node.js and React and introduced typed API contracts and automated testing practices.
 
-![SASS](https://img.shields.io/badge/Sass-gray?style=flat&logo=Sass)
-![Stylus](https://img.shields.io/badge/Stylus-gray?style=flat&logo=Stylus)
-![Less](https://img.shields.io/badge/Less-gray?style=flat&logo=Less)
-![Styled Component](https://img.shields.io/badge/StyledComponent-gray?style=flat&logo=CSS3)
-![Typescript](https://img.shields.io/badge/TypeScript-gray?style=flat&logo=TypeScript)
-![MUI](https://img.shields.io/badge/MUI-gray?style=flat&logo=MUI)
+## Languages and tools
 
----
+<p>
+  <img src="https://img.shields.io/badge/React-1f1f1f?style=for-the-badge&logo=react&logoColor=f29f05" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-1f1f1f?style=for-the-badge&logo=nodedotjs&logoColor=f2e205" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/.NET-1f1f1f?style=for-the-badge&logo=dotnet&logoColor=f29f05" alt=".NET"/>
+  <img src="https://img.shields.io/badge/TypeScript-1f1f1f?style=for-the-badge&logo=typescript&logoColor=f2e205" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/MySQL-1f1f1f?style=for-the-badge&logo=mysql&logoColor=f29f05" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Azure-1f1f1f?style=for-the-badge&logo=microsoftazure&logoColor=f2e205" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Docker-1f1f1f?style=for-the-badge&logo=docker&logoColor=f29f05" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Vite-1f1f1f?style=for-the-badge&logo=vite&logoColor=f2e205" alt="Vite"/>
+</p>
 
-I enjoy new challenges and new code experiences.
+## Selected work
 
-Here, you find some little projects and useful code snippets.
+This repository is also the source of my personal portfolio that was implemented with React, Vite, and Tailwind CSS.
 
-I hope it will be useful to you. :sunglasses:
+<div align="center">
+
+### Let's build something useful
+
+I'm open to interesting products and meaningful technical challenges.
+
+[Portfolio](https://github.com/tjmelo/tjmelo) · [Resume (EN-US)](./resumes/Thiago_Melo_Resume_EN.pdf) · [Currículo (PT-BR)](./resumes/Thiago_Melo_CV_PT-BR.pdf) · [Email](mailto:thiago.tmwd@gmail.com)
+
+</div>
