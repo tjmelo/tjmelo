@@ -45,25 +45,28 @@ This repository contains Thiago Melo's personal portfolio, a single-page React a
 Run commands from the repository root:
 
 ```bash
-npm install
-npm run dev
-npm run build
-npm run preview
+yarn install
+yarn dev
+yarn build
+yarn preview
+yarn release
 ```
 
-There is currently no test runner or lint script. The required validation is `npm run build`.
+There is currently no test runner or lint script. The required validation is `yarn build`.
+
+Run `yarn release` from a clean working tree. `standard-version` uses Conventional Commits to update the package version and `CHANGELOG.md`, then creates a release commit and Git tag. It does not publish the package.
 
 ## Change workflow
 
 1. Identify whether the task changes composition, a reusable component, content data, styling, or assets.
 2. Read the smallest relevant component and shared files.
 3. Make a surgical edit using the existing JSX and Tailwind patterns.
-4. Run `npm run build`.
+4. Run `yarn build`.
 5. Inspect the resulting diff to ensure no generated `dist/` files or unrelated files were added.
 
 ## Validation checklist
 
-- `npm run build` exits successfully.
+- `yarn build` exits successfully.
 - The page renders at desktop and mobile widths.
 - Anchor navigation reaches existing section IDs.
 - Mobile navigation opens, closes, and exposes the correct `aria-expanded` state.
