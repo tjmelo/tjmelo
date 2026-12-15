@@ -12,5 +12,5 @@ export function Button({ children, href, variant = 'primary' }) {
 }
 
 export function Brand() {
-  return <a className="flex shrink-0 items-center gap-3.5" href="#home" aria-label="Thiago Melo — home"><img className="size-[42px] rounded-xl" src="/images/brand.svg" alt="" /><span className="flex flex-col gap-0.5"><b className="text-[15px]">Thiago Melo</b><small className="font-mono text-[10px] tracking-[.08em] text-white/55">FULL-STACK ENGINEER</small></span></a>
+  return <a className="flex shrink-0 items-center gap-3.5" href="#home" aria-label="Thiago Melo — home"><img className="size-[42px] rounded-xl" src={`${import.meta.env.BASE_URL}images/brand.svg`} alt="" /><span className="flex flex-col gap-0.5"><b className="text-[15px]">Thiago Melo</b><small className="font-mono text-[10px] tracking-[.08em] text-white/55">FULL-STACK ENGINEER</small></span></a>
 }
