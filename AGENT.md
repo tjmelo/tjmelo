@@ -54,7 +54,9 @@ yarn release
 
 There is currently no test runner or lint script. The required validation is `yarn build`.
 
-Run `yarn release` from a clean working tree. `standard-version` uses Conventional Commits to update the package version and `CHANGELOG.md`, then creates a release commit and Git tag. It does not publish the package.
+Run `yarn release` from a clean working tree and the `main` branch. `standard-version` uses Conventional Commits to update the package version and `CHANGELOG.md`, then creates a release commit and Git tag. The script then builds the site and publishes `dist/` to the `gh-pages` branch on `origin`.
+
+Enable GitHub Pages once in the repository settings: choose **Deploy from a branch**, select `gh-pages` and `/(root)`. The portfolio is served at `https://tjmelo.github.io/`. After the release deploys, push the release commit and tag with `git push --follow-tags origin main`.
 
 ## Change workflow
 
